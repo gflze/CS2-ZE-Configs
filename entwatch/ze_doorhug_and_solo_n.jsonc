@@ -1,0 +1,223 @@
+[
+  {
+    "name": "Earth Materia",
+    "shortname": "Earth",
+    "hammerid": "207",
+    "message": true,
+    "ui": true,
+    "transfer": true,
+    "color": "orange",
+    "handlers": [
+      {
+        "hammerid": "206",
+        "event": "OnTrigger",
+        "mode": 2,
+        "cooldown": 60,
+        "maxuses": 0,
+        "message": true,
+        "ui": true
+      }
+    ]
+  },
+  {
+    "name": "Wind Materia",
+    "shortname": "Wind",
+    "hammerid": "170",
+    "message": true,
+    "ui": true,
+    "transfer": true,
+    "color": "green",
+    "handlers": [
+      {
+        "hammerid": "179",
+        "event": "OnTrigger",
+        "mode": 2,
+        "cooldown": 60,
+        "maxuses": 0,
+        "message": true,
+        "ui": true
+      }
+    ]
+  },
+  {
+    "name": "Yektima Materia",
+    "shortname": "Yektima",
+    "hammerid": "575",
+    "message": true,
+    "ui": true,
+    "transfer": true,
+    "color": "green",
+    "handlers": [
+      {
+        "hammerid": "572",
+        "event": "OnTrigger",
+        "mode": 3,
+        "cooldown": 0,
+        "maxuses": 1,
+        "message": true,
+        "ui": true
+      }
+    ]
+  },
+  {
+    "name": "Super Electro Materia",
+    "shortname": "Electro",
+    "hammerid": "560",
+    "message": true,
+    "ui": true,
+    "transfer": true,
+    "color": "blue",
+    "handlers": [
+      {
+        "hammerid": "563",
+        "event": "OnTrigger",
+        "mode": 2,
+        "cooldown": 60,
+        "maxuses": 0,
+        "message": true,
+        "ui": true
+      }
+    ]
+  },
+  {
+    "name": "Holy Grenade",
+    "shortname": "Holy",
+    "hammerid": "258",
+    "message": true,
+    "ui": true,
+    "transfer": true,
+    "color": "yellow",
+    "handlers": [
+      {
+        "hammerid": "253",
+        "event": "OnTrigger",
+        "mode": 3,
+        "cooldown": 0,
+        "maxuses": 1,
+        "message": true,
+        "ui": true
+      }
+    ]
+  },
+  {
+    "name": "Daddy's Minigun",
+    "shortname": "Minigun",
+    "hammerid": "591",
+    "message": true,
+    "ui": true,
+    "transfer": true,
+    "color": "grey",
+    "handlers": [
+      {
+        "type": "counterup",
+        "hammerid": "576",
+        "mode": 5,
+        "ui": true,
+        "message": false
+      }
+    ]
+  },
+  {
+    "name": "Dong Chainsaw",
+    "shortname": "Chainsaw",
+    "hammerid": "608",
+    "message": true,
+    "ui": true,
+    "transfer": true,
+    "color": "grey"
+  },
+  {
+    "name": "Zombie Bloodsucker",
+    "shortname": "ZM Bloodsucker",
+    "hammerid": "522",
+    "message": true,
+    "ui": true,
+    "transfer": false,
+    "color": "darkred",
+    "triggers": ["520"],
+    "handlers": [
+      {
+        "hammerid": "513",
+        "event": "OnTrigger",
+        "mode": 2,
+        "cooldown": 55,
+        "maxuses": 0,
+        "message": true,
+        "ui": true
+      }
+    ]
+  },
+  {
+    "name": "Zombie Boss",
+    "shortname": "ZM Boss",
+    "hammerid": "373",
+    "message": true,
+    "ui": true,
+    "transfer": false,
+    "color": "darkred",
+    "triggers": ["375"],
+    "handlers": [
+      {
+        "hammerid": "441",
+        "event": "OnTrigger",
+        "mode": 2,
+        "cooldown": 16,
+        "maxuses": 0,
+        "message": true,
+        "ui": true
+      }
+    ]
+  },
+  {
+    "name": "Zombie Balrog",
+    "shortname": "ZM Balrog",
+    "hammerid": "241",
+    "message": true,
+    "ui": true,
+    "transfer": false,
+    "color": "darkred",
+    "triggers": ["239"],
+    "handlers": [
+      {
+        "name": "Slash",
+        "hammerid": "226",
+        "event": "OnTrigger",
+        "mode": 2,
+        "cooldown": 4,
+        "maxuses": 0,
+        "message": false,
+        "ui": true
+      },
+      {
+        "name": "Roar",
+        "hammerid": "227",
+        "event": "OnTrigger",
+        "mode": 2,
+        "cooldown": 25,
+        "maxuses": 0,
+        "message": true,
+        "ui": true
+      }
+    ]
+  },
+  {
+    "name": "Zombie Nazgul",
+    "shortname": "ZM Nazgul",
+    "hammerid": "496",
+    "message": true,
+    "ui": true,
+    "transfer": false,
+    "color": "grey",
+    "triggers": ["494"]
+  },
+  {
+    "name": "Zombie Chocobo",
+    "shortname": "ZM Chocobo",
+    "hammerid": "192",
+    "message": true,
+    "ui": true,
+    "transfer": false,
+    "color": "yellow",
+    "triggers": ["190"]
+  }
+]
