@@ -37,6 +37,10 @@
 	{
 		"zr_infect_spawn_mz_ratio": true
 	},
+	"ze_mars_escape_xmas":
+	{
+		"zr_infect_spawn_mz_ratio": true
+	},
 
 	// Default whitelist, from workshop_cvar_whitelist.txt
 	"ammo_grenade_limit_default": true,
