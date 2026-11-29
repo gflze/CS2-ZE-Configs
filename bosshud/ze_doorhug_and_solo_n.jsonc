@@ -1,0 +1,15 @@
+[
+  {
+    "name": "Hemah",
+    "counter": "Boss_Counter"
+  },
+  {
+    "name": "Bender",
+    "counter": "Monster_ZM_Counter"
+  },
+  {
+    "name": "Balrog",
+    "breakable": "item_balrog_hp",
+    "timeout": 3.0
+  }
+]
