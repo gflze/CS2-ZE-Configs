@@ -1,0 +1,122 @@
+[
+  {
+    "name": "Heal",
+    "shortname": "Heal",
+    "hammerid": "9785",
+    "message": true,
+    "ui": true,
+    "transfer": true,
+    "color": "green",
+    "handlers": [
+      {
+        "type": "button",
+        "hammerid": "9786"
+      },
+      {
+        "hammerid": "9783",
+        "event": "OnPass",
+        "mode": 2,
+        "cooldown": 60,
+        "maxuses": 0,
+        "message": true,
+        "ui": true
+      }
+    ]
+  },
+  {
+    "name": "Ammo",
+    "shortname": "Ammo",
+    "hammerid": "9798",
+    "message": true,
+    "ui": true,
+    "transfer": true,
+    "color": "olive",
+    "handlers": [
+      {
+        "type": "button",
+        "hammerid": "9800"
+      },
+      {
+        "hammerid": "9797",
+        "event": "OnPass",
+        "mode": 2,
+        "cooldown": 90,
+        "maxuses": 0,
+        "message": true,
+        "ui": true
+      }
+    ]
+  },
+  {
+    "name": "Wall",
+    "shortname": "Wall",
+    "hammerid": "9823",
+    "message": true,
+    "ui": true,
+    "transfer": true,
+    "color": "yellow",
+    "handlers": [
+      {
+        "type": "button",
+        "hammerid": "9826"
+      },
+      {
+        "hammerid": "9822",
+        "event": "OnPass",
+        "mode": 2,
+        "cooldown": 70,
+        "maxuses": 0,
+        "message": true,
+        "ui": true
+      }
+    ]
+  },
+  {
+    "name": "Slow",
+    "shortname": "Slow",
+    "hammerid": "9853",
+    "message": true,
+    "ui": true,
+    "transfer": true,
+    "color": "blue",
+    "handlers": [
+      {
+        "type": "button",
+        "hammerid": "9855"
+      },
+      {
+        "hammerid": "9854",
+        "event": "OnPass",
+        "mode": 2,
+        "cooldown": 70,
+        "maxuses": 0,
+        "message": true,
+        "ui": true
+      }
+    ]
+  },
+  {
+    "name": "Teleport",
+    "shortname": "Teleport",
+    "hammerid": "9835",
+    "message": true,
+    "ui": true,
+    "transfer": true,
+    "color": "purple",
+    "handlers": [
+      {
+        "type": "button",
+        "hammerid": "9837"
+      },
+      {
+        "hammerid": "9836",
+        "event": "OnPass",
+        "mode": 2,
+        "cooldown": 90,
+        "maxuses": 0,
+        "message": true,
+        "ui": true
+      }
+    ]
+  }
+]
