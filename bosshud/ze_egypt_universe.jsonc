@@ -1,0 +1,9 @@
+[
+  {
+    "name": "Mini Boss",
+    "breakable": "boss1_hp"
+  },
+  {
+    "breakable": "boss2_hp"
+  }
+]
