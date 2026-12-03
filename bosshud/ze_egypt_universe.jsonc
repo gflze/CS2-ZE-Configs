@@ -5,5 +5,12 @@
   },
   {
     "breakable": "boss2_hp"
+  },
+  {
+    "hitmarkeronly": true,
+    "multitrigger": true,
+    "showbeaten": false,
+    "templated": true,
+    "breakable": "npc_break"
   }
 ]
