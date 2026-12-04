@@ -21,5 +21,12 @@
     "templated": true,
     "showbeaten": false,
     "breakable": "barnacle_physbox"
+  },
+  {
+    "hitmarkeronly": true,
+    "multitrigger": true,
+    "templated": true,
+    "showbeaten": false,
+    "breakable": "npc_physbox"
   }
 ]
