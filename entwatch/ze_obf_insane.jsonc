@@ -1,0 +1,34 @@
+[
+  {
+    "name": "Heal",
+    "shortname": "Heal",
+    "hammerid": "410",
+    "message": true,
+    "ui": true,
+    "transfer": true,
+    "color": "white",
+    "handlers": [
+      {
+        "type": "button",
+        "hammerid": "422"
+      },
+      {
+        "type": "counterup",
+        "hammerid": "11652",
+        "mode": 3,
+        "cooldown": 3,
+        "ui": true,
+        "message": true
+      }
+    ]
+  },
+  {
+    "name": "Fire Extinguisher",
+    "shortname": "Extinguisher",
+    "hammerid": "394",
+    "message": true,
+    "ui": true,
+    "transfer": true,
+    "color": "red"
+  }
+]
