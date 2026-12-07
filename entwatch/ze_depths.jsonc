@@ -13,6 +13,7 @@
         "hammerid": "11783"
       },
       {
+        "name": "Big Push",
         "hammerid": "11772",
         "event": "OnEqualTo",
         "mode": 2,
@@ -24,13 +25,64 @@
     ]
   },
   {
-    "name": "Trail",
-    "shortname": "Trail",
-    "hammerid": "12016",
+    "name": "The Green Key (Curse of Sloth)",
+    "shortname": "Green Key",
+    "hammerid": "13808",
     "message": true,
     "ui": true,
     "transfer": true,
-    "color": "white"
+    "color": "green",
+    "handlers": [
+      {
+        "type": "button",
+        "hammerid": "13809"
+      }
+    ]
+  },
+  {
+    "name": "The Yellow Key (Curse of Fog)",
+    "shortname": "Yellow Key",
+    "hammerid": "13741",
+    "message": true,
+    "ui": true,
+    "transfer": true,
+    "color": "yellow",
+    "handlers": [
+      {
+        "type": "button",
+        "hammerid": "13739"
+      }
+    ]
+  },
+  {
+    "name": "The Red Key (Curse of Inertia)",
+    "shortname": "Red Key",
+    "hammerid": "13849",
+    "message": true,
+    "ui": true,
+    "transfer": true,
+    "color": "red",
+    "handlers": [
+      {
+        "type": "button",
+        "hammerid": "13850"
+      }
+    ]
+  },
+  {
+    "name": "The Ancient Key",
+    "shortname": "Ancient Key",
+    "hammerid": "18237",
+    "message": true,
+    "ui": true,
+    "transfer": true,
+    "color": "grey",
+    "handlers": [
+      {
+        "type": "button",
+        "hammerid": "18241"
+      }
+    ]
   },
   {
     "name": "Fuel Can",
@@ -40,5 +92,14 @@
     "ui": true,
     "transfer": true,
     "color": "red"
+  },
+  {
+    "name": "Trail",
+    "shortname": "Trail",
+    "hammerid": "12016",
+    "message": true,
+    "ui": true,
+    "transfer": true,
+    "color": "white"
   }
 ]
