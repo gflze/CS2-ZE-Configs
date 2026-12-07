@@ -192,6 +192,15 @@
     ]
   },
   {
+    "name": "Music Box",
+    "shortname": "Music",
+    "hammerid": "22525",
+    "message": true,
+    "ui": true,
+    "transfer": true,
+    "color": "grey"
+  },
+  {
     "name": "Zombie Warp Magick",
     "shortname": "ZM Warp",
     "hammerid": "2402",
