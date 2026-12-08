@@ -28,6 +28,7 @@
   },
   {
     "name": "Dr. Cid",
+    "killtrigger": {"ent": "Famfrit_Killed_Relay", "output": "OnTrigger"},
     "counter": "Famfrit_Summon_Counter"
   },
   {
