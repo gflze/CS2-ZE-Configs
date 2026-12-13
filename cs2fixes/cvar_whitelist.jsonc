@@ -41,6 +41,11 @@
 	{
 		"zr_infect_spawn_mz_ratio": true
 	},
+	"ze_ffxiv_pharos_sirius_night":
+	{
+		// Tries to force radar off for no reason, original map never did this
+		"sv_disable_radar": false
+	},
 
 	// Default whitelist, from workshop_cvar_whitelist.txt
 	"ammo_grenade_limit_default": true,
