@@ -1,0 +1,80 @@
+[
+    {
+        "name": "Level 1",
+        "match": {
+            "io": [
+                {
+                    "output": "OnUser1",
+                    "target": "leveling_counter",
+                    "input": "Add",
+                    "param": "1",
+                    "count": 1
+                }
+            ]
+        },
+        "restore": {
+            "score": 100,
+            "io": [
+                {
+                    "output": "OnUser1",
+                    "target": "leveling_counter",
+                    "input": "Add",
+                    "param": "1",
+                    "count": 1
+                }
+            ]
+        }
+    },
+    {
+        "name": "Level 2",
+        "match": {
+            "io": [
+                {
+                    "output": "OnUser1",
+                    "target": "leveling_counter",
+                    "input": "Add",
+                    "param": "1",
+                    "count": 2
+                }
+            ]
+        },
+        "restore": {
+            "score": 200,
+            "io": [
+                {
+                    "output": "OnUser1",
+                    "target": "leveling_counter",
+                    "input": "Add",
+                    "param": "1",
+                    "count": 2
+                }
+            ]
+        }
+    },
+    {
+        "name": "Level 3",
+        "match": {
+            "io": [
+                {
+                    "output": "OnUser1",
+                    "target": "leveling_counter",
+                    "input": "Add",
+                    "param": "1",
+                    "count": 3
+                }
+            ]
+        },
+        "restore": {
+            "score": 300,
+            "io": [
+                {
+                    "output": "OnUser1",
+                    "target": "leveling_counter",
+                    "input": "Add",
+                    "param": "1",
+                    "count": 3
+                }
+            ]
+        }
+    }
+]

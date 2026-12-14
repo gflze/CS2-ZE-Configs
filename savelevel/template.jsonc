@@ -1,0 +1,39 @@
+[
+    {
+        "name": "",         // Name of this level e.g. "Level 2"
+        "match": {          // Object of values that must match on the player when they disconnect
+            "name": "",     // OPTIONAL: The player entity name
+            "context": [    // OPTIONAL: Each context must have a positive integer value, as in filter_activator_context
+                ""
+            ],
+            "io": [         // OPTIONAL: Array of outputs on the player, all must exist to match
+                {
+                    "output": "",
+                    "target": "",
+                    "input": "",
+                    "param": "",    // OPTIONAL
+                    "count": 1      // OPTIONAL player needs this exact number of this output to match
+                }
+            ]
+        },
+        "restore": {        // Values to restore when the player rejoins
+            "name": "",
+            "context": [
+
+            ],
+            "io": [
+                {
+                    "output": "",
+                    "target": "",
+                    "input": "",
+                    "param": "",        // OPTIONAL
+                    "delay": 0.0,       // OPTIONAL
+                    "timestofire": -1,  // OPTIONAL
+                    "count": 1          // OPTIONAL number of times to add this output
+                }
+            ],
+            "kills": 0,     // Number of kills to add
+            "score": 0      // Score to add
+        }
+    }
+]
