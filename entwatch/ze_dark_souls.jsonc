@@ -74,6 +74,29 @@
         ]
     },
     {
+        "name": "Dark Smoke",
+        "shortname": "Dark Smoke",
+        "hammerid": "208042",
+        "message": true,
+        "ui": true,
+        "transfer": true,
+        "color": "purple",
+        "handlers": [
+            {
+                "type": "button",
+                "hammerid": "208046"
+            },
+            {
+                "type": "counterdown",
+                "hammerid": "208045",
+                "mode": 3,
+                "cooldown": 0.75,
+                "ui": true,
+                "message": true
+            }
+        ]
+    },
+    {
         "name": "Chaos Storm",
         "shortname": "Chaos Storm",
         "hammerid": "140886",
@@ -120,6 +143,29 @@
         ]
     },
     {
+        "name": "Profaned Flame",
+        "shortname": "Profaned Flame",
+        "hammerid": "208063",
+        "message": true,
+        "ui": true,
+        "transfer": true,
+        "color": "red",
+        "handlers": [
+            {
+                "type": "button",
+                "hammerid": "208067"
+            },
+            {
+                "type": "counterdown",
+                "hammerid": "208066",
+                "mode": 3,
+                "cooldown": 0.75,
+                "ui": true,
+                "message": true
+            }
+        ]
+    },
+    {
         "name": "Hidden Body",
         "shortname": "Hidden Body",
         "hammerid": "140884",
@@ -158,6 +204,29 @@
             {
                 "type": "counterdown",
                 "hammerid": "142477",
+                "mode": 3,
+                "cooldown": 2.5,
+                "ui": true,
+                "message": true
+            }
+        ]
+    },
+    {
+        "name": "Soulmass",
+        "shortname": "Soulmass",
+        "hammerid": "208085",
+        "message": true,
+        "ui": true,
+        "transfer": true,
+        "color": "blue",
+        "handlers": [
+            {
+                "type": "button",
+                "hammerid": "208083"
+            },
+            {
+                "type": "counterdown",
+                "hammerid": "208088",
                 "mode": 3,
                 "cooldown": 2.5,
                 "ui": true,
@@ -355,7 +424,7 @@
                 "type": "counterdown",
                 "hammerid": "142480",
                 "mode": 3,
-                "cooldown": 2.5,
+                "cooldown": 10,
                 "ui": true,
                 "message": true
             }
@@ -364,20 +433,20 @@
     {
         "name": "Zombie Rapport",
         "shortname": "ZM Rapport",
-        "hammerid": "140880",
+        "hammerid": "212374",
         "message": true,
         "ui": true,
         "color": "yellow",
         "handlers": [
             {
                 "type": "button",
-                "hammerid": "143835"
+                "hammerid": "212353"
             },
             {
                 "type": "counterdown",
-                "hammerid": "142476",
+                "hammerid": "212364",
                 "mode": 3,
-                "cooldown": 2.5,
+                "cooldown": 15,
                 "ui": true,
                 "message": true
             }
@@ -421,7 +490,7 @@
                 "type": "counterdown",
                 "hammerid": "142479",
                 "mode": 3,
-                "cooldown": 20,
+                "cooldown": 30,
                 "ui": true,
                 "message": true
             }
@@ -443,7 +512,7 @@
                 "type": "counterdown",
                 "hammerid": "142468",
                 "mode": 3,
-                "cooldown": 15,
+                "cooldown": 25,
                 "ui": true,
                 "message": true
             }
