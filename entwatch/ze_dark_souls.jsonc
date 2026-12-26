@@ -87,7 +87,7 @@
                 "hammerid": "208046"
             },
             {
-                "type": "counterdown",
+                "type": "counterup",
                 "hammerid": "208045",
                 "mode": 3,
                 "cooldown": 0.75,
@@ -156,7 +156,7 @@
                 "hammerid": "208067"
             },
             {
-                "type": "counterdown",
+                "type": "counterup",
                 "hammerid": "208066",
                 "mode": 3,
                 "cooldown": 0.75,
@@ -225,7 +225,7 @@
                 "hammerid": "208083"
             },
             {
-                "type": "counterdown",
+                "type": "counterup",
                 "hammerid": "208088",
                 "mode": 3,
                 "cooldown": 2.5,
