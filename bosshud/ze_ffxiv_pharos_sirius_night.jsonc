@@ -27,6 +27,7 @@
     "name": "Golem",
     "minorhud": true,
     "multitrigger": true,
+    "templated": true,
     "counter": "golem_hp"
   },
   {
@@ -59,5 +60,15 @@
   {
     "name": "Yojimbo",
     "breakable": "yojimbo_body"
+  },
+  {
+    "name": "Bahamut Rock Wall",
+    "showbeaten": false,
+    "breakable": "bahamut_rock_body"
+  },
+  {
+    "name": "Rock Wall",
+    "showbeaten": false,
+    "breakable": "stage_savage_final_rock_body"
   }
 ]
