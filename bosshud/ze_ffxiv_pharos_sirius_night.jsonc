@@ -27,6 +27,7 @@
     "name": "Golem",
     "minorhud": true,
     "multitrigger": true,
+    "templated": true,
     "counter": "golem_hp"
   },
   {
