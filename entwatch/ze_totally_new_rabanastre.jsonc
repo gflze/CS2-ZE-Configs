@@ -1,0 +1,185 @@
+[
+  {
+    "name": "Thunder Magick",
+    "shortname": "Thunder",
+    "hammerid": "1003",
+    "message": true,
+    "ui": true,
+    "transfer": true,
+    "color": "blue",
+    "handlers": [
+      {
+        "hammerid": "1005",
+        "event": "OnTrigger",
+        "mode": 2,
+        "cooldown": 60,
+        "maxuses": 0,
+        "message": true,
+        "ui": true
+      }
+    ]
+  },
+  {
+    "name": "Oil Magick",
+    "shortname": "Oil",
+    "hammerid": "1013",
+    "message": true,
+    "ui": true,
+    "transfer": true,
+    "color": "yellow",
+    "triggers": [""],
+    "handlers": [
+      {
+        "hammerid": "1015",
+        "event": "OnTrigger",
+        "mode": 2,
+        "cooldown": 60,
+        "maxuses": 0,
+        "message": true,
+        "ui": true
+      }
+    ]
+  },
+  {
+    "name": "Wind Magick",
+    "shortname": "Wind",
+    "hammerid": "1074",
+    "message": true,
+    "ui": true,
+    "transfer": true,
+    "color": "green",
+    "handlers": [
+      {
+        "hammerid": "1096",
+        "event": "OnTrigger",
+        "mode": 2,
+        "cooldown": 60,
+        "maxuses": 0,
+        "message": true,
+        "ui": true
+      }
+    ]
+  },
+  {
+    "name": "Aqua Magick",
+    "shortname": "Aqua",
+    "hammerid": "1071",
+    "message": true,
+    "ui": true,
+    "transfer": true,
+    "color": "darkblue",
+    "handlers": [
+      {
+        "hammerid": "1073",
+        "event": "OnTrigger",
+        "mode": 2,
+        "cooldown": 60,
+        "maxuses": 0,
+        "message": true,
+        "ui": true
+      }
+    ]
+  },
+  {
+    "name": "Cure Magick",
+    "shortname": "Cure",
+    "hammerid": "911",
+    "message": true,
+    "ui": true,
+    "transfer": true,
+    "color": "white",
+    "handlers": [
+      {
+        "hammerid": "909",
+        "event": "OnTrigger",
+        "mode": 2,
+        "cooldown": 60,
+        "maxuses": 0,
+        "message": true,
+        "ui": true
+      }
+    ]
+  },
+  {
+    "name": "Scathe Magick",
+    "shortname": "Scathe",
+    "hammerid": "971",
+    "message": true,
+    "ui": true,
+    "transfer": true,
+    "color": "purple",
+    "handlers": [
+      {
+        "hammerid": "973",
+        "event": "OnPass",
+        "mode": 3,
+        "cooldown": 0,
+        "maxuses": 1,
+        "message": true,
+        "ui": true
+      }
+    ]
+  },
+  {
+    "name": "Zombie Bleed Magick",
+    "shortname": "ZM Bleed",
+    "hammerid": "607",
+    "message": true,
+    "ui": true,
+    "transfer": false,
+    "color": "red",
+    "triggers": ["605"],
+    "handlers": [
+      {
+        "hammerid": "608",
+        "event": "OnTrigger",
+        "mode": 2,
+        "cooldown": 60,
+        "maxuses": 0,
+        "message": true,
+        "ui": true
+      }
+    ]
+  },
+  {
+    "name": "Zombie Doom Magick",
+    "shortname": "ZM Doom",
+    "hammerid": "1041",
+    "message": true,
+    "ui": true,
+    "transfer": false,
+    "color": "darkred",
+    "triggers": ["1043"],
+    "handlers": [
+      {
+        "hammerid": "1019",
+        "event": "OnTrigger",
+        "mode": 2,
+        "cooldown": 60,
+        "maxuses": 0,
+        "message": true,
+        "ui": true
+      }
+    ]
+  },
+  {
+    "name": "Zombie Chocobo",
+    "shortname": "ZM Chocobo",
+    "hammerid": "1021",
+    "message": true,
+    "ui": true,
+    "transfer": false,
+    "color": "yellow",
+    "triggers": ["1022"],
+    "handlers": [
+      {
+        "type": "counterup",
+        "hammerid": "1018",
+        "mode": 3,
+        "cooldown": 60,
+        "ui": true,
+        "message": true
+      }
+    ]
+  }
+]
