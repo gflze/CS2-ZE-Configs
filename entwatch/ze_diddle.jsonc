@@ -213,11 +213,21 @@
     "color": "orange",
     "handlers": [
       {
-        "type": "button",
+        "name": "Normal",
         "hammerid": "5160",
-        "event": "OnPressed",
+        "event": "OnUser1",
         "mode": 2,
         "cooldown": 20,
+        "maxuses": 0,
+        "message": true,
+        "ui": true
+      },
+      {
+        "name": "Extreme",
+        "hammerid": "5160",
+        "event": "OnUser1",
+        "mode": 2,
+        "cooldown": 100,
         "maxuses": 0,
         "message": true,
         "ui": true
