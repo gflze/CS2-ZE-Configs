@@ -5,18 +5,22 @@
   },
   {
     "name": "Generator 1",
+    "showbeaten": false,
     "counter": "stage_1_block1"
   },
   {
     "name": "Generator 2",
+    "showbeaten": false,
     "counter": "stage_1_block2"
   },
   {
     "name": "Generator 3",
+    "showbeaten": false,
     "counter": "stage_1_block3"
   },
   {
     "name": "Generator 4",
+    "showbeaten": false,
     "counter": "stage_1_block4"
   },
   {
