@@ -44,5 +44,12 @@
     "showbeaten": false,
     "templated": true,
     "breakable": "hp_t_rotate"
+  },
+  {
+    "hitmarkeronly": true,
+    "multitrigger": true,
+    "showbeaten": false,
+    "templated": true,
+    "breakable": "hp_t_push"
   }
 ]
