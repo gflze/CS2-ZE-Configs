@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Spikeball",
+    "shortname": "Heal",
+    "hammerid": "27287",
+    "message": true,
+    "ui": true,
+    "transfer": true,
+    "color": "white",
+    "handlers": [
+      {
+        "type": "button",
+        "hammerid": "27282"
+      },
+      {
+        "hammerid": "27280",
+        "event": "OnPass",
+        "mode": 2,
+        "cooldown": 65,
+        "maxuses": 0,
+        "message": true,
+        "ui": true
+      }
+    ]
+  },
+  {
+    "name": "Freeze",
+    "shortname": "Freeze",
+    "hammerid": "27266",
+    "message": true,
+    "ui": true,
+    "transfer": true,
+    "color": "blue",
+    "handlers": [
+      {
+        "type": "button",
+        "hammerid": "27262"
+      },
+      {
+        "hammerid": "27268",
+        "event": "OnPass",
+        "mode": 3,
+        "cooldown": 15,
+        "maxuses": 3,
+        "message": true,
+        "ui": true
+      }
+    ]
+  },
+  {
+    "name": "Flamethrower",
+    "shortname": "Flamethrower",
+    "hammerid": "27291",
+    "message": true,
+    "ui": true,
+    "transfer": true,
+    "color": "orange",
+    "handlers": [
+      {
+        "type": "button",
+        "hammerid": "27296"
+      },
+      {
+        "hammerid": "27298",
+        "event": "OnPass",
+        "mode": 2,
+        "cooldown": 20,
+        "maxuses": 0,
+        "message": true,
+        "ui": true
+      }
+    ]
+  }
+]
