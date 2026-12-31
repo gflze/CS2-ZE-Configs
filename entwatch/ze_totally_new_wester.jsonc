@@ -1,0 +1,326 @@
+[
+  {
+    "name": "Wind Magick",
+    "shortname": "Wind",
+    "hammerid": "1432",
+    "message": true,
+    "ui": true,
+    "transfer": true,
+    "color": "green",
+    "handlers": [
+      {
+        "hammerid": "1612",
+        "event": "OnTrigger",
+        "mode": 2,
+        "cooldown": 65,
+        "maxuses": 0,
+        "message": true,
+        "ui": true
+      }
+    ]
+  },
+  {
+    "name": "Heal Magick",
+    "shortname": "Heal",
+    "hammerid": "1426",
+    "message": true,
+    "ui": true,
+    "transfer": true,
+    "color": "white",
+    "handlers": [
+      {
+        "hammerid": "1606",
+        "event": "OnTrigger",
+        "mode": 2,
+        "cooldown": 60,
+        "maxuses": 0,
+        "message": true,
+        "ui": true
+      }
+    ]
+  },
+  {
+    "name": "Earth Magick",
+    "shortname": "Earth",
+    "hammerid": "1427",
+    "message": true,
+    "ui": true,
+    "transfer": true,
+    "color": "orange",
+    "handlers": [
+      {
+        "hammerid": "1607",
+        "event": "OnTrigger",
+        "mode": 2,
+        "cooldown": 65,
+        "maxuses": 0,
+        "message": true,
+        "ui": true
+      }
+    ]
+  },
+  {
+    "name": "Fire Magick",
+    "shortname": "Fire",
+    "hammerid": "1419",
+    "message": true,
+    "ui": true,
+    "transfer": true,
+    "color": "red",
+    "handlers": [
+      {
+        "hammerid": "1609",
+        "event": "OnTrigger",
+        "mode": 2,
+        "cooldown": 65,
+        "maxuses": 0,
+        "message": true,
+        "ui": true
+      }
+    ]
+  },
+  {
+    "name": "Electro Magick",
+    "shortname": "Electro",
+    "hammerid": "1430",
+    "message": true,
+    "ui": true,
+    "transfer": true,
+    "color": "yellow",
+    "handlers": [
+      {
+        "hammerid": "1610",
+        "event": "OnTrigger",
+        "mode": 2,
+        "cooldown": 65,
+        "maxuses": 0,
+        "message": true,
+        "ui": true
+      }
+    ]
+  },
+  {
+    "name": "Water Magick",
+    "shortname": "Water",
+    "hammerid": "1414",
+    "message": true,
+    "ui": true,
+    "transfer": true,
+    "color": "darkblue",
+    "handlers": [
+      {
+        "hammerid": "1611",
+        "event": "OnTrigger",
+        "mode": 2,
+        "cooldown": 65,
+        "maxuses": 0,
+        "message": true,
+        "ui": true
+      }
+    ]
+  },
+  {
+    "name": "Holy Magick",
+    "shortname": "Holy",
+    "hammerid": "1424",
+    "message": true,
+    "ui": true,
+    "transfer": true,
+    "color": "white",
+    "handlers": [
+      {
+        "hammerid": "1608",
+        "event": "OnTrigger",
+        "mode": 3,
+        "cooldown": 20,
+        "maxuses": 1,
+        "message": true,
+        "ui": true
+      }
+    ]
+  },
+  {
+    "name": "Solo Winner",
+    "shortname": "Solo Winner",
+    "hammerid": "1590",
+    "message": true,
+    "ui": true,
+    "transfer": false,
+    "color": "olive",
+    "triggers": ["783", "785"],
+    "handlers": [
+      {
+        "type": "button",
+        "hammerid": "787"
+      }
+    ]
+  },
+  {
+    "name": "Zombie Ice",
+    "shortname": "ZM Ice",
+    "hammerid": "1468",
+    "message": true,
+    "ui": true,
+    "transfer": false,
+    "color": "blue",
+    "triggers": ["550"],
+    "handlers": [
+      {
+        "hammerid": "1470",
+        "event": "OnTrigger",
+        "mode": 2,
+        "cooldown": 80,
+        "maxuses": 0,
+        "message": true,
+        "ui": true
+      }
+    ]
+  },
+  {
+    "name": "Zombie Fire",
+    "shortname": "ZM Fire",
+    "hammerid": "1467",
+    "message": true,
+    "ui": true,
+    "transfer": false,
+    "color": "red",
+    "triggers": ["552"],
+    "handlers": [
+      {
+        "hammerid": "1465",
+        "event": "OnTrigger",
+        "mode": 2,
+        "cooldown": 80,
+        "maxuses": 0,
+        "message": true,
+        "ui": true
+      }
+    ]
+  },
+  {
+    "name": "Zombie Heal",
+    "shortname": "ZM Heal",
+    "hammerid": "538",
+    "message": true,
+    "ui": true,
+    "transfer": false,
+    "color": "yellow",
+    "triggers": ["533"],
+    "handlers": [
+      {
+        "hammerid": "1459",
+        "event": "OnTrigger",
+        "mode": 2,
+        "cooldown": 80,
+        "maxuses": 0,
+        "message": true,
+        "ui": true
+      }
+    ]
+  },
+  {
+    "name": "Zombie Shield",
+    "shortname": "ZM Shield",
+    "hammerid": "1452",
+    "message": true,
+    "ui": true,
+    "transfer": false,
+    "color": "blue",
+    "triggers": ["501"],
+    "handlers": [
+      {
+        "hammerid": "1457",
+        "event": "OnTrigger",
+        "mode": 2,
+        "cooldown": 80,
+        "maxuses": 0,
+        "message": true,
+        "ui": true
+      }
+    ]
+  },
+  {
+    "name": "Zombie Lure",
+    "shortname": "ZM Lure",
+    "hammerid": "1407",
+    "message": true,
+    "ui": true,
+    "transfer": false,
+    "color": "purple",
+    "triggers": ["529"],
+    "handlers": [
+      {
+        "hammerid": "1408",
+        "event": "OnTrigger",
+        "mode": 2,
+        "cooldown": 80,
+        "maxuses": 0,
+        "message": true,
+        "ui": true
+      }
+    ]
+  },
+  {
+    "name": "Zombie Warp",
+    "shortname": "ZM Warp",
+    "hammerid": "1433",
+    "message": true,
+    "ui": true,
+    "transfer": false,
+    "color": "red",
+    "triggers": ["525"],
+    "handlers": [
+      {
+        "hammerid": "1434",
+        "event": "OnTrigger",
+        "mode": 2,
+        "cooldown": 80,
+        "maxuses": 0,
+        "message": true,
+        "ui": true
+      }
+    ]
+  },
+  {
+    "name": "Zombie Invisibility",
+    "shortname": "ZM Invis",
+    "hammerid": "1435",
+    "message": true,
+    "ui": true,
+    "transfer": false,
+    "color": "yellow",
+    "triggers": ["488"],
+    "handlers": [
+      {
+        "hammerid": "1436",
+        "event": "OnTrigger",
+        "mode": 2,
+        "cooldown": 80,
+        "maxuses": 0,
+        "message": true,
+        "ui": true
+      }
+    ]
+  },
+  {
+    "name": "Zombie Blind",
+    "shortname": "ZM Blind",
+    "hammerid": "1411",
+    "message": true,
+    "ui": true,
+    "transfer": false,
+    "color": "gray",
+    "triggers": ["527"],
+    "handlers": [
+      {
+        "hammerid": "1412",
+        "event": "OnTrigger",
+        "mode": 2,
+        "cooldown": 80,
+        "maxuses": 0,
+        "message": true,
+        "ui": true
+      }
+    ]
+  }
+]
