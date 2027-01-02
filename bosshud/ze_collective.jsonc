@@ -1,0 +1,10 @@
+[
+  {
+    "name": "The World Eater",
+    "multitrigger": true,
+    "showbeaten": false,
+    "templated": true,
+    "timeout": 1.0,
+    "breakable": "i_vauffworldeater_hp"
+  }
+]
