@@ -416,8 +416,6 @@
     "color": "red",
     "handlers": [
       {
-        "name": "",
-        "type": "relay",
         "hammerid": "3115",
         "event": "OnTrigger",
         "message": true,
@@ -498,8 +496,6 @@
     "color": "red",
     "handlers": [
       {
-        "name": "",
-        "type": "relay",
         "hammerid": "3139",
         "event": "OnTrigger",
         "message": true,
@@ -511,8 +507,8 @@
     ]
   },
   {
-    "name": "StormBlade",
-    "shortname": "StormBlade",
+    "name": "Storm Blade",
+    "shortname": "Storm Blade",
     "hammerid": "3140",
     "message": true,
     "ui": true,
@@ -520,20 +516,19 @@
     "color": "blue",
     "handlers": [
       {
-        "name": "",
-        "type": "relay",
         "hammerid": "3145",
         "event": "OnTrigger",
         "message": true,
         "ui": true,
         "mode": 2,
-        "cooldown": 150
+        "cooldown": 150,
+        "maxuses": 0
       }
     ]
   },
   {
-    "name": "DestructoHammer",
-    "shortname": "DestructoHammer",
+    "name": "Zombie Destructo Hammer",
+    "shortname": "ZM Hammer",
     "hammerid": "3146",
     "message": true,
     "ui": true,
@@ -541,8 +536,6 @@
     "color": "red",
     "handlers": [
       {
-        "name": "",
-        "type": "relay",
         "hammerid": "3151",
         "event": "OnTrigger",
         "message": true,
