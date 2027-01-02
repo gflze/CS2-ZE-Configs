@@ -3,7 +3,8 @@
     "name": "Gabranth",
     "counter": "Boss_HP",
     "backup": "Boss_HP_Init",
-    "iterator": "Boss_HP_Counter"
+    "iterator": "Boss_HP_Counter",
+    "reverseiterator": true
   },
   {
     "name": "Guardian",
