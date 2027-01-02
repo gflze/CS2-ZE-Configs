@@ -1,0 +1,608 @@
+[
+  {
+    "name": "Zombie Squid",
+    "shortname": "ZM Squid",
+    "hammerid": "2984",
+    "message": true,
+    "ui": true,
+    "transfer": false,
+    "color": "grey",
+    "handlers": [
+      {
+        "hammerid": "2989",
+        "event": "OnTrigger",
+        "mode": 3,
+        "cooldown": 10,
+        "maxuses": 1,
+        "message": true,
+        "ui": true
+      }
+    ]
+  },
+  {
+    "name": "Dragonslayer",
+    "shortname": "Dragonslayer",
+    "hammerid": "2990",
+    "message": true,
+    "ui": true,
+    "transfer": true,
+    "color": "blue"
+  },
+  {
+    "name": "Zombie Pizza Baker",
+    "shortname": "ZM Pizza",
+    "hammerid": "2978",
+    "message": true,
+    "ui": true,
+    "transfer": false,
+    "color": "red",
+    "handlers": [
+      {
+        "hammerid": "2983",
+        "event": "OnTrigger",
+        "mode": 3,
+        "cooldown": 10,
+        "maxuses": 3,
+        "message": true,
+        "ui": true
+      }
+    ]
+  },
+  {
+    "name": "Baguette",
+    "shortname": "Baguette",
+    "hammerid": "2996",
+    "message": true,
+    "ui": true,
+    "transfer": true,
+    "color": "blue"
+  },
+  {
+    "name": "Mini Slots",
+    "shortname": "Mini Slots",
+    "hammerid": "3002",
+    "message": true,
+    "ui": true,
+    "transfer": true,
+    "color": "blue",
+    "handlers": [
+      {
+        "hammerid": "3007",
+        "event": "OnTrigger",
+        "mode": 2,
+        "cooldown": 1,
+        "maxuses": 0,
+        "message": false,
+        "ui": true
+      }
+    ]
+  },
+  {
+    "name": "Bill Nye",
+    "shortname": "Bill Nye",
+    "hammerid": "3008",
+    "message": true,
+    "ui": true,
+    "transfer": true,
+    "color": "blue",
+    "handlers": [
+      {
+        "hammerid": "3013",
+        "event": "OnTrigger",
+        "mode": 3,
+        "cooldown": 0,
+        "maxuses": 1,
+        "message": true,
+        "ui": true
+      }
+    ]
+  },
+  {
+    "name": "Peanut Butter",
+    "shortname": "Peanut Butter",
+    "hammerid": "3014",
+    "message": true,
+    "ui": true,
+    "transfer": true,
+    "color": "blue",
+    "handlers": [
+      {
+        "hammerid": "3019",
+        "event": "OnTrigger",
+        "mode": 3,
+        "cooldown": 5,
+        "maxuses": 10,
+        "message": true,
+        "ui": true
+      }
+    ]
+  },
+  {
+    "name": "Claymore",
+    "shortname": "Claymore",
+    "hammerid": "3020",
+    "message": true,
+    "ui": true,
+    "transfer": true,
+    "color": "blue",
+    "handlers": [
+      {
+        "hammerid": "3025",
+        "event": "OnTrigger",
+        "mode": 3,
+        "cooldown": 0.2,
+        "maxuses": 10,
+        "message": true,
+        "ui": true
+      }
+    ]
+  },
+  {
+    "name": "Zombie Fling",
+    "shortname": "ZM Fling",
+    "hammerid": "3026",
+    "message": true,
+    "ui": true,
+    "transfer": false,
+    "color": "red",
+    "handlers": [
+      {
+        "hammerid": "3031",
+        "event": "OnTrigger",
+        "mode": 3,
+        "cooldown": 30,
+        "maxuses": 1,
+        "message": true,
+        "ui": true
+      }
+    ]
+  },
+  {
+    "name": "Piggyback",
+    "shortname": "Piggyback",
+    "hammerid": "3032",
+    "message": true,
+    "ui": true,
+    "transfer": false,
+    "color": "blue"
+  },
+  {
+    "name": "Hackerman",
+    "shortname": "Hackerman",
+    "hammerid": "3038",
+    "message": true,
+    "ui": true,
+    "transfer": true,
+    "color": "blue",
+    "handlers": [
+      {
+        "hammerid": "3043",
+        "event": "OnTrigger",
+        "mode": 3,
+        "cooldown": 0,
+        "maxuses": 1,
+        "message": true,
+        "ui": true
+      }
+    ]
+  },
+  {
+    "name": "Zombie Bomb Chuck",
+    "shortname": "ZM Bomb",
+    "hammerid": "3044",
+    "message": true,
+    "ui": true,
+    "transfer": false,
+    "color": "red",
+    "handlers": [
+      {
+        "hammerid": "3049",
+        "event": "OnTrigger",
+        "mode": 3,
+        "cooldown": 10,
+        "maxuses": 3,
+        "message": true,
+        "ui": true
+      }
+    ]
+  },
+  {
+    "name": "Zombie Roar",
+    "shortname": "ZM Roar",
+    "hammerid": "3050",
+    "message": true,
+    "ui": true,
+    "transfer": false,
+    "color": "red",
+    "handlers": [
+      {
+        "hammerid": "3055",
+        "event": "OnTrigger",
+        "mode": 3,
+        "cooldown": 30,
+        "maxuses": 1,
+        "message": true,
+        "ui": true
+      }
+    ]
+  },
+  {
+    "name": "Zombie Greasy Fingers",
+    "shortname": "ZM Grease",
+    "hammerid": "3056",
+    "message": true,
+    "ui": true,
+    "transfer": false,
+    "color": "red",
+    "handlers": [
+      {
+        "hammerid": "3061",
+        "event": "OnTrigger",
+        "mode": 3,
+        "cooldown": 0,
+        "maxuses": 1,
+        "message": true,
+        "ui": true
+      }
+    ]
+  },
+  {
+    "name": "Zombie Poise",
+    "shortname": "ZM Poise",
+    "hammerid": "3062",
+    "message": true,
+    "ui": true,
+    "transfer": false,
+    "color": "red",
+    "handlers": [
+      {
+        "hammerid": "3067",
+        "event": "OnTrigger",
+        "message": true,
+        "ui": true,
+        "mode": 3,
+        "cooldown": 0,
+        "maxuses": 1
+      }
+    ]
+  },
+  {
+    "name": "Zombie Flight",
+    "shortname": "ZM Flight",
+    "hammerid": "3068",
+    "message": true,
+    "ui": true,
+    "transfer": false,
+    "color": "red",
+    "handlers": [
+      {
+        "hammerid": "3073",
+        "event": "OnTrigger",
+        "message": true,
+        "ui": true,
+        "mode": 3,
+        "cooldown": 0,
+        "maxuses": 1
+      }
+    ]
+  },
+  {
+    "name": "Zombie Gust",
+    "shortname": "ZM Gust",
+    "hammerid": "3074",
+    "message": true,
+    "ui": true,
+    "transfer": false,
+    "color": "grey",
+    "handlers": [
+      {
+        "hammerid": "3079",
+        "event": "OnTrigger",
+        "message": true,
+        "ui": true,
+        "mode": 3,
+        "cooldown": 10,
+        "maxuses": 5
+      }
+    ]
+  },
+  {
+    "name": "Zombie Puller",
+    "shortname": "ZM Puller",
+    "hammerid": "3080",
+    "message": true,
+    "ui": true,
+    "transfer": false,
+    "color": "red",
+    "handlers": [
+      {
+        "hammerid": "3085",
+        "event": "OnTrigger",
+        "message": true,
+        "ui": true,
+        "mode": 3,
+        "cooldown": 10,
+        "maxuses": 5
+      }
+    ]
+  },
+  {
+    "name": "Bhop Steroids",
+    "shortname": "Steroids",
+    "hammerid": "3086",
+    "message": true,
+    "ui": true,
+    "transfer": true,
+    "color": "blue",
+    "handlers": [
+      {
+        "hammerid": "3091",
+        "event": "OnUser1",
+        "message": false,
+        "ui": true,
+        "mode": 3,
+        "cooldown": 0,
+        "maxuses": 30
+      }
+    ]
+  },
+  {
+    "name": "Zombie Stone",
+    "shortname": "ZM Stone",
+    "hammerid": "3092",
+    "message": true,
+    "ui": true,
+    "transfer": false,
+    "color": "red",
+    "handlers": [
+      {
+        "hammerid": "3097",
+        "event": "OnTrigger",
+        "message": true,
+        "ui": true,
+        "mode": 3,
+        "cooldown": 3,
+        "maxuses": 10
+      }
+    ]
+  },
+  {
+    "name": "Zombie Impostor",
+    "shortname": "ZM Impostor",
+    "hammerid": "3098",
+    "message": true,
+    "ui": true,
+    "transfer": false,
+    "color": "red",
+    "handlers": [
+      {
+        "hammerid": "3103",
+        "event": "OnTrigger",
+        "message": true,
+        "ui": true,
+        "mode": 3,
+        "cooldown": 0,
+        "maxuses": 1
+      }
+    ]
+  },
+  {
+    "name": "Earth Crystal",
+    "shortname": "Earth",
+    "hammerid": "3104",
+    "message": true,
+    "ui": true,
+    "transfer": true,
+    "color": "orange",
+    "handlers": [
+      {
+        "hammerid": "3109",
+        "event": "OnTrigger",
+        "message": true,
+        "ui": true,
+        "mode": 3,
+        "cooldown": 0,
+        "maxuses": 1
+      }
+    ]
+  },
+  {
+    "name": "Fire Crystal",
+    "shortname": "Fire",
+    "hammerid": "3110",
+    "message": true,
+    "ui": true,
+    "transfer": true,
+    "color": "red",
+    "handlers": [
+      {
+        "hammerid": "3115",
+        "event": "OnTrigger",
+        "message": true,
+        "ui": true,
+        "mode": 3,
+        "cooldown": 0,
+        "maxuses": 1
+      }
+    ]
+  },
+  {
+    "name": "Wind Crystal",
+    "shortname": "Wind",
+    "hammerid": "3116",
+    "message": true,
+    "ui": true,
+    "transfer": true,
+    "color": "green",
+    "handlers": [
+      {
+        "hammerid": "3121",
+        "event": "OnTrigger",
+        "message": true,
+        "ui": true,
+        "mode": 3,
+        "cooldown": 0,
+        "maxuses": 1
+      }
+    ]
+  },
+  {
+    "name": "Water Crystal",
+    "shortname": "Water",
+    "hammerid": "3122",
+    "message": true,
+    "ui": true,
+    "transfer": true,
+    "color": "blue",
+    "handlers": [
+      {
+        "hammerid": "3127",
+        "event": "OnTrigger",
+        "message": true,
+        "ui": true,
+        "mode": 3,
+        "cooldown": 0,
+        "maxuses": 1
+      }
+    ]
+  },
+  {
+    "name": "Rift",
+    "shortname": "Rift",
+    "hammerid": "3128",
+    "message": true,
+    "ui": true,
+    "transfer": true,
+    "color": "blue",
+    "handlers": [
+      {
+        "hammerid": "3133",
+        "event": "OnTrigger",
+        "message": true,
+        "ui": true,
+        "mode": 3,
+        "cooldown": 1,
+        "maxuses": 2
+      }
+    ]
+  },
+  {
+    "name": "Zombie Rift",
+    "shortname": "ZM Rift",
+    "hammerid": "3134",
+    "message": true,
+    "ui": true,
+    "transfer": false,
+    "color": "red",
+    "handlers": [
+      {
+        "hammerid": "3139",
+        "event": "OnTrigger",
+        "message": true,
+        "ui": true,
+        "mode": 3,
+        "cooldown": 1,
+        "maxuses": 2
+      }
+    ]
+  },
+  {
+    "name": "Storm Blade",
+    "shortname": "Storm Blade",
+    "hammerid": "3140",
+    "message": true,
+    "ui": true,
+    "transfer": true,
+    "color": "blue",
+    "handlers": [
+      {
+        "hammerid": "3145",
+        "event": "OnTrigger",
+        "message": true,
+        "ui": true,
+        "mode": 2,
+        "cooldown": 150,
+        "maxuses": 0
+      }
+    ]
+  },
+  {
+    "name": "Zombie Destructo Hammer",
+    "shortname": "ZM Hammer",
+    "hammerid": "3146",
+    "message": true,
+    "ui": true,
+    "transfer": false,
+    "color": "red",
+    "handlers": [
+      {
+        "hammerid": "3151",
+        "event": "OnTrigger",
+        "message": true,
+        "ui": true,
+        "mode": 3,
+        "cooldown": 3,
+        "maxuses": 5
+      }
+    ]
+  },
+  {
+    "name": "Heal Orb",
+    "shortname": "Heal",
+    "hammerid": "3152",
+    "message": true,
+    "ui": true,
+    "transfer": true,
+    "color": "blue",
+    "handlers": [
+      {
+        "hammerid": "3157",
+        "event": "OnTrigger",
+        "message": true,
+        "ui": true,
+        "mode": 3,
+        "cooldown": 0,
+        "maxuses": 1
+      }
+    ]
+  },
+  {
+    "name": "Moon Boost",
+    "shortname": "Moon",
+    "hammerid": "3158",
+    "message": true,
+    "ui": true,
+    "transfer": true,
+    "color": "blue",
+    "handlers": [
+      {
+        "hammerid": "3163",
+        "event": "OnTrigger",
+        "message": true,
+        "ui": true,
+        "mode": 2,
+        "cooldown": 1,
+        "maxuses": 0
+      }
+    ]
+  },
+  {
+    "name": "Zombie Moon Boost",
+    "shortname": "ZM Boost",
+    "hammerid": "3164",
+    "message": true,
+    "ui": true,
+    "transfer": false,
+    "color": "red",
+    "handlers": [
+      {
+        "hammerid": "3169",
+        "event": "OnTrigger",
+        "message": true,
+        "ui": true,
+        "mode": 2,
+        "cooldown": 1
+      }
+    ]
+  }
+]
