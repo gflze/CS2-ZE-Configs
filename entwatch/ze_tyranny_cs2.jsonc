@@ -208,8 +208,8 @@
         "hammerid": "5152",
         "event": "OnPass",
         "mode": 3,
-        "cooldown": 1,
-        "maxuses": 20,
+        "cooldown": 20,
+        "maxuses": 1,
         "message": true,
         "ui": true
       }
