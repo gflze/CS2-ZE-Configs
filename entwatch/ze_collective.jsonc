@@ -1,7 +1,7 @@
 [
   {
-    "name": "Squid",
-    "shortname": "Squid",
+    "name": "Zombie Squid",
+    "shortname": "ZM Squid",
     "hammerid": "2984",
     "message": true,
     "ui": true,
@@ -29,8 +29,8 @@
     "color": "blue"
   },
   {
-    "name": "Pizza Baker",
-    "shortname": "Pizza",
+    "name": "Zombie Pizza Baker",
+    "shortname": "ZM Pizza",
     "hammerid": "2978",
     "message": true,
     "ui": true,
